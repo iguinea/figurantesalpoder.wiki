@@ -167,3 +167,16 @@ legacy en marcha puede pisar el primer deploy del workflow — re-ejecutarlo.
 - Apple Developer: 99 USD/año. Play Store: 25 USD **alta única** (pero cuentas
   personales nuevas exigen 12 testers × 14 días en closed testing antes de producción).
 - Gratis = sin Paid Apps Agreement ni comisiones.
+
+---
+
+## 15. "Removed from Sale" tras tocar Pricing
+
+Al editar Pricing and Availability a mano se puede dejar la app **retirada de venta**
+sin darse cuenta (ASC muestra "This app was removed from sale… Go to Pricing and
+Availability to add it back").
+
+**Fix**: en Pricing and Availability, verificar "Make this app available" ✓ + los 175
+países → **Save**. El estado de la versión vuelve a "Ready for Distribution" y la
+visibilidad pública propaga en hasta 24 h (el lookup de iTunes API es de lo último en
+reflejarlo — no entrar en pánico si sigue en 0 resultados unas horas).
