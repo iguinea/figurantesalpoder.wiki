@@ -176,7 +176,8 @@ Al editar Pricing and Availability a mano se puede dejar la app **retirada de ve
 sin darse cuenta (ASC muestra "This app was removed from sale… Go to Pricing and
 Availability to add it back").
 
-**Fix**: en Pricing and Availability, verificar "Make this app available" ✓ + los 175
-países → **Save**. El estado de la versión vuelve a "Ready for Distribution" y la
-visibilidad pública propaga en hasta 24 h (el lookup de iTunes API es de lo último en
-reflejarlo — no entrar en pánico si sigue en 0 resultados unas horas).
+**Fix completo (verificado en vivo)**: en Pricing and Availability → Edit → marcar
+**"Make this app available"** + seleccionar la disponibilidad (**todos los países**) →
+Save. El estado de la versión pasa por **"Processing to Available"** (propagación a las
+175 tiendas, puede tardar horas) → Available. El lookup de iTunes API es de lo último
+en reflejarlo — no entrar en pánico si sigue en 0 resultados unas horas.
